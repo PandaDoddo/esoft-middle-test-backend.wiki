@@ -1,6 +1,4 @@
-# Иерархия тестовых пользователей (php artisan apiato:seed-test)
-
-### Данные пользователей
+### Данные пользователей (php artisan apiato:seed-test)
 ![image](https://user-images.githubusercontent.com/23201292/175226186-698368d6-f771-476f-b554-31dec867c975.png)
 
 ### Иерархия визуально
